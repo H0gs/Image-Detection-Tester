@@ -1,0 +1,584 @@
+{
+  "timestamp": "2026-02-18T13:00:01.241194",
+  "model_path": "yolo/best.pt",
+  "confidence_threshold": 0.25,
+  "total_images": 51,
+  "images_with_trash": 31,
+  "images_without_trash": 20,
+  "correct_predictions": 31,
+  "incorrect_predictions": 20,
+  "true_positives": 31,
+  "true_negatives": 0,
+  "false_positives": 20,
+  "false_negatives": 0,
+  "trash_images_results": [
+    {
+      "filename": "min_deb_street_002.png",
+      "detected_trash": true,
+      "confidence": 92.36,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_1_min_deb_street_002.png"
+    },
+    {
+      "filename": "min_deb_street_003.png",
+      "detected_trash": true,
+      "confidence": 91.74,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_2_min_deb_street_003.png"
+    },
+    {
+      "filename": "trash_pile_001.png",
+      "detected_trash": true,
+      "confidence": 90.9,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_3_trash_pile_001.png"
+    },
+    {
+      "filename": "trash_pile_002.png",
+      "detected_trash": true,
+      "confidence": 93.51,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_4_trash_pile_002.png"
+    },
+    {
+      "filename": "trash_pile_003.png",
+      "detected_trash": true,
+      "confidence": 90.15,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_5_trash_pile_003.png"
+    },
+    {
+      "filename": "trash_pile_004.png",
+      "detected_trash": true,
+      "confidence": 94.21,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_6_trash_pile_004.png"
+    },
+    {
+      "filename": "trash_pile_005.png",
+      "detected_trash": true,
+      "confidence": 92.8,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_7_trash_pile_005.png"
+    },
+    {
+      "filename": "trash_pile_006.png",
+      "detected_trash": true,
+      "confidence": 94.39,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_8_trash_pile_006.png"
+    },
+    {
+      "filename": "trash_pile_007.png",
+      "detected_trash": true,
+      "confidence": 93.5,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_9_trash_pile_007.png"
+    },
+    {
+      "filename": "trash_pile_008.png",
+      "detected_trash": true,
+      "confidence": 92.89,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_10_trash_pile_008.png"
+    },
+    {
+      "filename": "trash_pile_009.png",
+      "detected_trash": true,
+      "confidence": 95.92,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_11_trash_pile_009.png"
+    },
+    {
+      "filename": "trash_pile_010.png",
+      "detected_trash": true,
+      "confidence": 93.12,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_12_trash_pile_010.png"
+    },
+    {
+      "filename": "trash_pile_011.png",
+      "detected_trash": true,
+      "confidence": 92.97,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_13_trash_pile_011.png"
+    },
+    {
+      "filename": "trash_pile_012.png",
+      "detected_trash": true,
+      "confidence": 93.42,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_14_trash_pile_012.png"
+    },
+    {
+      "filename": "trash_pile_013.png",
+      "detected_trash": true,
+      "confidence": 93.86,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_15_trash_pile_013.png"
+    },
+    {
+      "filename": "trash_pile_014.png",
+      "detected_trash": true,
+      "confidence": 93.72,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_16_trash_pile_014.png"
+    },
+    {
+      "filename": "trash_pile_015.png",
+      "detected_trash": true,
+      "confidence": 94.49,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_17_trash_pile_015.png"
+    },
+    {
+      "filename": "trash_pile_016.png",
+      "detected_trash": true,
+      "confidence": 93.61,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_18_trash_pile_016.png"
+    },
+    {
+      "filename": "trash_pile_017.png",
+      "detected_trash": true,
+      "confidence": 93.52,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_19_trash_pile_017.png"
+    },
+    {
+      "filename": "trash_pile_018.png",
+      "detected_trash": true,
+      "confidence": 93.89,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_20_trash_pile_018.png"
+    },
+    {
+      "filename": "trash_pile_019.png",
+      "detected_trash": true,
+      "confidence": 92.95,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_21_trash_pile_019.png"
+    },
+    {
+      "filename": "trash_pile_020.png",
+      "detected_trash": true,
+      "confidence": 92.43,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_22_trash_pile_020.png"
+    },
+    {
+      "filename": "trash_pile_021.png",
+      "detected_trash": true,
+      "confidence": 92.01,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_23_trash_pile_021.png"
+    },
+    {
+      "filename": "trash_pile_022.png",
+      "detected_trash": true,
+      "confidence": 93.17,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_24_trash_pile_022.png"
+    },
+    {
+      "filename": "trash_pile_023.png",
+      "detected_trash": true,
+      "confidence": 92.74,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_25_trash_pile_023.png"
+    },
+    {
+      "filename": "trash_pile_024.png",
+      "detected_trash": true,
+      "confidence": 91.58,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_26_trash_pile_024.png"
+    },
+    {
+      "filename": "trash_pile_025.png",
+      "detected_trash": true,
+      "confidence": 95.97,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_27_trash_pile_025.png"
+    },
+    {
+      "filename": "trash_pile_026.png",
+      "detected_trash": true,
+      "confidence": 93.03,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_28_trash_pile_026.png"
+    },
+    {
+      "filename": "trash_pile_027.png",
+      "detected_trash": true,
+      "confidence": 88.26,
+      "types": [
+        "trash"
+      ],
+      "count": 2,
+      "is_correct": true,
+      "output_image": "trash_29_trash_pile_027.png"
+    },
+    {
+      "filename": "trash_pile_028.png",
+      "detected_trash": true,
+      "confidence": 93.5,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_30_trash_pile_028.png"
+    },
+    {
+      "filename": "trash_pile_029.png",
+      "detected_trash": true,
+      "confidence": 89.05,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": true,
+      "output_image": "trash_31_trash_pile_029.png"
+    }
+  ],
+  "no_trash_images_results": [
+    {
+      "filename": "clean_street_001.png",
+      "detected_trash": true,
+      "confidence": 94.23,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_1_clean_street_001.png"
+    },
+    {
+      "filename": "clean_street_002.png",
+      "detected_trash": true,
+      "confidence": 92.65,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_2_clean_street_002.png"
+    },
+    {
+      "filename": "clean_street_003.png",
+      "detected_trash": true,
+      "confidence": 91.38,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_3_clean_street_003.png"
+    },
+    {
+      "filename": "clean_street_004.png",
+      "detected_trash": true,
+      "confidence": 90.95,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_4_clean_street_004.png"
+    },
+    {
+      "filename": "clean_street_005.png",
+      "detected_trash": true,
+      "confidence": 93.44,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_5_clean_street_005.png"
+    },
+    {
+      "filename": "clean_street_006.png",
+      "detected_trash": true,
+      "confidence": 92.78,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_6_clean_street_006.png"
+    },
+    {
+      "filename": "clean_street_007.png",
+      "detected_trash": true,
+      "confidence": 91.95,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_7_clean_street_007.png"
+    },
+    {
+      "filename": "clean_street_008.png",
+      "detected_trash": true,
+      "confidence": 91.3,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_8_clean_street_008.png"
+    },
+    {
+      "filename": "clean_street_009.png",
+      "detected_trash": true,
+      "confidence": 92.14,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_9_clean_street_009.png"
+    },
+    {
+      "filename": "clean_street_010.png",
+      "detected_trash": true,
+      "confidence": 86.74,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_10_clean_street_010.png"
+    },
+    {
+      "filename": "clean_street_011.png",
+      "detected_trash": true,
+      "confidence": 93.56,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_11_clean_street_011.png"
+    },
+    {
+      "filename": "clean_street_012.png",
+      "detected_trash": true,
+      "confidence": 89.56,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_12_clean_street_012.png"
+    },
+    {
+      "filename": "clean_street_013.png",
+      "detected_trash": true,
+      "confidence": 93.25,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_13_clean_street_013.png"
+    },
+    {
+      "filename": "clean_street_014.png",
+      "detected_trash": true,
+      "confidence": 94.11,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_14_clean_street_014.png"
+    },
+    {
+      "filename": "clean_street_015.png",
+      "detected_trash": true,
+      "confidence": 92.83,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_15_clean_street_015.png"
+    },
+    {
+      "filename": "clean_street_016.png",
+      "detected_trash": true,
+      "confidence": 82.6,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_16_clean_street_016.png"
+    },
+    {
+      "filename": "clean_street_017.png",
+      "detected_trash": true,
+      "confidence": 92.67,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_17_clean_street_017.png"
+    },
+    {
+      "filename": "clean_street_018.png",
+      "detected_trash": true,
+      "confidence": 91.55,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_18_clean_street_018.png"
+    },
+    {
+      "filename": "clean_street_019.png",
+      "detected_trash": true,
+      "confidence": 94.44,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_19_clean_street_019.png"
+    },
+    {
+      "filename": "min_deb_street_001.png",
+      "detected_trash": true,
+      "confidence": 93.76,
+      "types": [
+        "trash"
+      ],
+      "count": 1,
+      "is_correct": false,
+      "output_image": "clean_20_min_deb_street_001.png"
+    }
+  ],
+  "score": 31,
+  "max_score": 51,
+  "accuracy": 60.78,
+  "precision": 60.78,
+  "recall": 100.0
+}
